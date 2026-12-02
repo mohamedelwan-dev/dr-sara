@@ -1,2 +1,0 @@
-import{j as r}from"./query-Byl-_-ya.js";import{c as s}from"./index-uu30R9h2.js";function i({className:a,...t}){return r.jsx("div",{className:s("card",a),...t})}function o({className:a,...t}){return r.jsx("div",{className:s("flex items-center justify-between gap-3 p-5 pb-0",a),...t})}function c({className:a,...t}){return r.jsx("h3",{className:s("font-display text-lg font-bold text-primary-900",a),...t})}function d({className:a,...t}){return r.jsx("div",{className:s("p-5",a),...t})}export{i as C,d as a,c as b,o as c};
-//# sourceMappingURL=Card-7f9AjWed.js.map

@@ -1,2 +1,0 @@
-import{j as n}from"./query-Byl-_-ya.js";import{c as a}from"./index-uu30R9h2.js";function i({children:e,tone:r="primary",className:t}){const o={primary:"bg-primary-100 text-primary-800",gold:"bg-gold-100 text-gold-800",green:"bg-green-100 text-green-800",red:"bg-red-100 text-red-700",gray:"bg-slate-100 text-slate-600",ivory:"bg-ivory text-primary-800"};return n.jsx("span",{className:a("inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-bold",o[r],t),children:e})}export{i as B};
-//# sourceMappingURL=Badge-D6GhOgho.js.map
