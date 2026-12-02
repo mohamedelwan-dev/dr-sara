@@ -1,0 +1,2 @@
+const n=new Set(["research_papers","publications","scientific_supervisions","scientific_discussions","research_projects","courses","lectures","scientific_insights","news","profile_content"]);function r(i,s,e){const t=e==null||e==="";return n.has(i)&&s==="published"&&t}function c(i){return i.replace(/[\\%_]/g,"\\$&")}function o(i,s){const e=c(s.trim());return e?i.map(t=>`${t}.ilike.%${e}%`).join(","):""}function a(i,s){return s<=0?1:Math.max(1,Math.ceil(i/s))}export{o as b,r as s,a as t};
+//# sourceMappingURL=content-DrXNvcp4.js.map
